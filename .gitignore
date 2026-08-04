@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Large Files (Keep empty folder structure)
+data/*.csv
+!data/.gitkeep
+
+# Saved Model Weights (Large PyTorch Binaries)
+models/*
+!models/.gitkeep
+logs/
+
+# VS Code & OS Configs
+.vscode/
+.DS_Store
+Thumbs.db
